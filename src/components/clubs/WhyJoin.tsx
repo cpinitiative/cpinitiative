@@ -95,7 +95,7 @@ export default function WhyJoin() {
               </div>
               <div className="mt-6">
                 <h2 className="text-3xl font-extrabold tracking-tight text-gray-900">
-                  Club Learning Management System (Early Access)
+                  Club Learning Management System
                 </h2>
                 <p className="mt-4 text-lg text-gray-500">
                   Use a Learning Management System that's fully integrated with
@@ -103,13 +103,20 @@ export default function WhyJoin() {
                   club members. Includes a live leaderboard to encourage
                   competition!
                 </p>
-                <div className="mt-6">
+                <div className="mt-6 flex flex-wrap items-center gap-3">
                   <a
                     href="https://usaco.guide/groups/join?key=ixvVQZVoaT8oZy7GB8ea"
                     target="_blank"
                     className="inline-flex px-4 py-2 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-700 hover:to-indigo-700"
                   >
                     Try it out
+                  </a>
+                  <a
+                    href="/clubs/GroupsGuide"
+                    target="_blank"
+                    className="inline-flex items-center justify-center px-5 py-2 border border-transparent text-base leading-6 font-medium rounded-md text-purple-700 bg-purple-100 hover:text-purple-600 hover:bg-purple-50 focus:outline-none focus:shadow-outline focus:border-purple-300 transition duration-150 ease-in-out"
+                  >
+                    New to Club LMS? Read the user guide here.
                   </a>
                 </div>
               </div>

@@ -70,7 +70,11 @@ function IndexPage(source: InferGetStaticPropsType<typeof getStaticProps>) {
                   Learn USACO through high-quality classes with vetted,
                   experienced instructors and a curated curriculum.
                 </Card>
-                <Card title="Clubs" borderColor="border-green-600" url="/clubs">
+                <Card
+                  title="Clubs"
+                  borderColor="border-green-600"
+                  url="/clubs"
+                >
                   Running a CP/CS club? Get access to curriculum, problemsets,
                   and contests tailored for school clubs!
                 </Card>
