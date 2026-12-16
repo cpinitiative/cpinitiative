@@ -24,7 +24,7 @@ export default async function processLiveRegistration(
     email = email?.trim()
 
     console.warn("start process registration")
-    const orderID = orderData.orderID
+    const orderID = orderData?.orderID
 
     if (
       !level ||
