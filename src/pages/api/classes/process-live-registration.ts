@@ -68,7 +68,7 @@ export default async function processLiveRegistration(
     }
     const ref = db
       .collection("classes-registration")
-      .doc("2026oct")
+      .doc("2027jan")
       .collection("registrations")
       .doc()
     console.log(
@@ -78,7 +78,7 @@ export default async function processLiveRegistration(
     const joinLinkRef = db.collection("group-join-links").doc()
     await joinLinkRef.set({
       groupId:
-        level === "beginner" ? "OmpMTednkEM8hVR89kSR" : "IPYV8hiN1N1hLKRZxbbq",
+        level === "beginner" ? "AcW4ATjZFeUwk1QimbBO" : "jNXzSr744ICsjnVi6IOB",
       revoked: false,
       numUses: 0,
       maxUses: 1,

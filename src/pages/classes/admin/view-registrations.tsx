@@ -26,7 +26,7 @@ export default function ViewRegistrationPage() {
     hasPermission,
     registrations: registrationsIncludingDeleted,
     loading: isLoading,
-  } = useClassRegistrations<LiveClassRegistration>("2026oct", soundOn)
+  } = useClassRegistrations<LiveClassRegistration>("2027jan", soundOn)
   const [showDetailModal, setShowDetailModal] = useState(false)
   const [detailModalRegistrationId, setDetailModalRegistrationId] = useState("")
   const [detailModalFASubmittingApproval, setDetailModalFASubmittingApproval] =
@@ -447,7 +447,7 @@ export default function ViewRegistrationPage() {
                     firebase
                       .firestore()
                       .collection("classes-registration")
-                      .doc("2026oct")
+                      .doc("2027jan")
                       .collection("registrations")
                       .doc(detailModalRegistrationId)
                       .update({
@@ -489,7 +489,7 @@ export default function ViewRegistrationPage() {
                     firebase
                       .firestore()
                       .collection("classes-registration")
-                      .doc("2026oct")
+                      .doc("2027jan")
                       .collection("registrations")
                       .doc(detailModalRegistrationId)
                       .update({
