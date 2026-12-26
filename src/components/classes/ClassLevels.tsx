@@ -45,7 +45,7 @@ export default function ClassLevels() {
                 <div className="flex-1 flex flex-col justify-between px-6 pt-6 pb-8 bg-gray-50 space-y-6 sm:p-10 sm:pt-6">
                   <ul className="space-y-4">
                     {[
-                      "Sundays, 5-7pm PDT during 10/4/26 to 12/13/26.",
+                      "Sundays, 5-7pm PDT during 1/17/27 to 4/4/27.",
                       "File / Fast I/O",
                       "Time Complexity",
                       "Data Structures and Simulation",
@@ -117,7 +117,7 @@ export default function ClassLevels() {
                 <div className="flex-1 flex flex-col justify-between px-6 pt-6 pb-8 bg-gray-50 space-y-6 sm:p-10 sm:pt-6">
                   <ul className="space-y-4">
                     {[
-                      "Saturdays, 4-6pm PDT during 10/3/26 to 12/12/26.",
+                      "Saturdays, 4-6pm PDT during 1/16/27 to 4/3/27.",
                       "Prefix Sums",
                       "Sorting with Custom Comparators",
                       "Two Pointers",
