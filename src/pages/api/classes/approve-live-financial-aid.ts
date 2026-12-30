@@ -32,7 +32,7 @@ export default async function approveFinancialAid(
     const joinLinkRef = db.collection("group-join-links").doc()
     await joinLinkRef.set({
       groupId:
-        level === "beginner" ? "AcW4ATjZFeUwk1QimbBO" : "jNXzSr744ICsjnVi6IOB",
+        level === "beginner" ? "QtA1GW4wcp2aQGsZLuPN" : "y5yGhe6sI5boFZwBsYfr",
       revoked: false,
       numUses: 0,
       maxUses: 1,
